@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+<pdn interval="300" enabled="YES" estimator="DistFlow" calculator="None" MLRP="0.5" source_bus="" DecBuses="" SmartCharge="NO" />
+<v2g interval="300" enabled="YES" />
+<rl_clean interval="1" enabled="YES" enable_training="True" control_all_vehicles="True" penetration_rate="30.0" target_vehicle_list="" model_filename="rl_clean.pkl" save_frequency="1800" q_learning_rate="0.1" learning_rate="0.1">
+<online>
+<item btime="0" etime="172800" />
+</online>
+</rl_clean>
+</root>
